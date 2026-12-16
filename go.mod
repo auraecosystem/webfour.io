@@ -69,8 +69,8 @@ require (
 	github.com/aws/smithy-go v1.29.0 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/blakesmith/ar v0.0.0-20190502131153-809d4375e1fb // indirect
-	github.com/caarlos0/log v0.5.3 // indirect
-	github.com/caarlos0/pinata v0.3.4 // indirect
+	github.com/caarlos0/log v0.6.2 // indirect
+	github.com/caarlos0/pinata v0.4.1 // indirect
 	github.com/cavaliergopher/cpio v1.0.1 // indirect
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
