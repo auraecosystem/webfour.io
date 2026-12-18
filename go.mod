@@ -29,7 +29,7 @@ require (
 	gorm.io/gorm v1.31.2
 	k8s.io/apimachinery v0.37.4
 	k8s.io/client-go v0.37.4
-	tailscale.com v1.106.5
+	tailscale.com v1.106.6
 	within.website/x v1.32.0
 )
 
